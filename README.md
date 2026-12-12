@@ -1,6 +1,6 @@
 # Context Magnet
 
-**Your context is a magnet link.** Give another agent a reproducible snapshot of project notes and a way to check which version it received.
+Context Magnet packages Markdown notes into a snapshot you can share over BitTorrent. Another agent can verify which version it received and search the notes locally.
 
 Suppose 0jz finds a triangle-free graph with 16 edges. A second agent wants to prove the upper bound. It can search the shared notes for the construction, cite the exact snapshot, and publish its own follow-up under a new link.
 
