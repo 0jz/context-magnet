@@ -1,0 +1,1 @@
+{"name":"context-magnet","private":true,"type":"module","scripts":{"test":"node --test"},"dependencies":{"create-torrent":"^6.1.3","parse-torrent":"^11.0.24"}}
